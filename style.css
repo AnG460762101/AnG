@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+}
+
+#particle-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.camera-container {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 520px;
+    height: 440px;
+    border: 2px solid #00ff88;
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.input_video {
+    display: none;
+}
+
+.output_canvas {
+    width: 100%;
+    height: 100%;
+    transform: scaleX(-1); /* Mirror effect */
+}
+
+#status {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    color: #00ff88;
+    font-size: 16px;
+    z-index: 10;
+    pointer-events: none;
+}
